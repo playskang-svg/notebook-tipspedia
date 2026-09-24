@@ -26,7 +26,7 @@
 
 주의할 점:
 - **`/tags/*`·`/search/`·404는 `noindex`이고 사이트맵에서 뺐다.** 태그는 글마다 거의 안 겹쳐 얇은 페이지만 쌓이기 때문(팁스피디아와 같은 이유). 색인 대상은 홈·글·`/categories/*`·`/posts/`·`/archives/`·정책 문서.
-- 모든 내부 주소는 **끝에 `/`가 붙는다**(테마 기본). Firebase도 `trailingSlash: true`로 맞췄다. 바꾸지 않는다.
+- 모든 내부 주소는 **끝에 `/`가 붙는다**(테마 기본). Workers도 `html_handling: "auto-trailing-slash"`로 맞췄다. 바꾸지 않는다.
 - 이미지는 `passthroughImageService`(빌드 때 변환 안 함)라 **WebP로 올린다**. PNG/JPG가 main에 올라오면 `webp-convert` 워크플로가 바꿔 다시 커밋한다.
 - 원본 blog0001/AstroPaper는 OG 이미지를 Google Sans Code로 그려 **한글 제목이 □로 깨진다.** 여기선 Pretendard로 고쳤다(blog0001 쪽은 아직 그대로).
 - 새 라이브러리를 들이기 전에 먼저 확인한다.
@@ -39,17 +39,20 @@ npm run dev          # http://localhost:4321 (predev로 제휴링크 동기화)
 npm run build        # 제휴링크 동기화 → 콘텐츠 게이트 → astro check → astro build → Pagefind 색인 — CI와 같은 게이트
 npm run lint         # eslint
 npm run format       # prettier (CI는 format:check)
-npm run preview      # dist/ 미리보기 (Firebase에 올라갈 결과물과 동일)
+npm run preview      # dist/ 미리보기 (Workers에 올라갈 결과물과 동일)
 npm run sync:affiliate   # ../affiliatelink/data/affiliate-links.json → data/ (없으면 커밋된 사본 사용)
 ```
 
-## 배포 — autopub_f (Firebase Hosting)
+## 배포 — Cloudflare Workers (정적 에셋)
 
-- Firebase 프로젝트 `tipspedia-kr`(팁스피디아와 같은 프로젝트) 안의 **별도 호스팅 사이트 `notebook-tipspedia-kr`** → `notebook-tipspedia-kr.web.app`, 도메인 `notebook.tipspedia.kr`.
-- **브랜치 → PR → main 머지**하면 `.github/workflows/firebase-hosting-merge.yml`이 lint·format·build 검증 후 배포한다. PR에서는 검증만 한다.
-- 워크플로가 필요로 하는 저장소 시크릿: `FIREBASE_SERVICE_ACCOUNT_TIPSPEDIA_KR`(tipspedia 저장소와 같은 값). 호스팅 사이트가 없으면 워크플로가 만든다. `CLOUDFLARE_DNS_TOKEN`이 있으면 도메인 연결까지 자동으로 한다(없으면 건너뜀).
-- 수동 도메인 연결: `node .github/autopub_f/firebase-domain.mjs --project tipspedia-kr --site notebook-tipspedia-kr --domain notebook.tipspedia.kr`
-- Cloudflare(wrangler)로 배포하지 않는다. DNS는 Cloudflare 존 `tipspedia.kr`, 레코드는 반드시 DNS only(회색 구름).
+- Worker 이름 `notebook-tipspedia`, 도메인 `notebook.tipspedia.kr`(2026-09-24 사용자 결정으로 Firebase Hosting에서 옮김). Worker 스크립트 없이 `dist/`를 정적 에셋으로만 서빙한다 — 설정은 `wrangler.jsonc`.
+- **브랜치 → PR → main 머지**하면 `.github/workflows/deploy.yml`이 lint·format·build 검증 후 `wrangler deploy`한다. PR에서는 검증만 한다.
+- 저장소 시크릿: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`. 없으면 배포 단계만 건너뛴다.
+- 커스텀 도메인은 `wrangler.jsonc`의 `routes`(`custom_domain: true`)가 배포 때 Cloudflare 존 `tipspedia.kr`에 레코드를 만들어 연결한다. 같은 이름의 레코드가 이미 있으면 연결이 실패하므로 지우고 다시 배포한다. Workers 커스텀 도메인은 프록시(주황 구름)가 정상이다.
+- `workers_dev: false` — workers.dev 주소는 열지 않는다(정본과 중복 색인 방지).
+- 헤더(캐시·보안)는 `public/_headers`, `/sitemap.xml → /sitemap-index.xml` 301은 `public/_redirects`. 빌드 때 `dist/`로 복사되고 wrangler가 읽는다.
+- 수동 배포: `npm run build && npx wrangler deploy`
+- `webp-convert` 워크플로가 봇 권한으로 main에 커밋한 변경은 배포 워크플로를 깨우지 않는다 — 그 뒤 배포가 필요하면 Actions에서 `Deploy to Cloudflare Workers`를 수동 실행한다.
 
 ## 지켜야 할 것
 

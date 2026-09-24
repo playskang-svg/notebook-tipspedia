@@ -30,6 +30,5 @@ public/pagefind
 .pnpm-store
 
 
-# firebase
-.firebase/
-firebase-debug.log*
+# wrangler
+.wrangler/
