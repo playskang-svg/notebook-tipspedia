@@ -125,6 +125,12 @@
       @apply text-foreground inline-block cursor-pointer select-none [&_p]:hidden [&_ul]:my-0!;
     }
 
+    /* remark-toc가 앵커로 쓰는 "## 목차" 헤딩 자체는 숨긴다 — 바로 뒤에 오는
+       <details><summary>목차</summary>가 화면에 보이는 유일한 라벨이다. */
+    #목차 {
+      @apply hidden;
+    }
+
     summary {
       @apply focus-visible:outline-accent focus-visible:no-underline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-dashed;
     }
