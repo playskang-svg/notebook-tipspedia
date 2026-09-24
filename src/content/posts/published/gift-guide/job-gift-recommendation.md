@@ -7,6 +7,11 @@ keyword: "취업선물 추천"
 decision: "취업선물로 노트북은 회사 지급 노트북 유무와 재택·외근 빈도를 먼저 확인한 뒤에만 고려한다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/job-gift-recommendation.webp
+imageAlt: "나무 책상 위에 놓인 노트북, 재택·사무 공간 느낌"
+imageCaption: "사무용 노트북 예시 사진입니다."
+imageCredit: "Minh Pham"
+imageCreditUrl: "https://unsplash.com/photos/IisDPFNUS4k"
 keySpecs:
   - label: "판단 기준 1"
     value: "회사가 노트북을 지급하는지"

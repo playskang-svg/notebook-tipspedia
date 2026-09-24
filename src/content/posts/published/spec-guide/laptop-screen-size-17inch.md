@@ -7,6 +7,11 @@ keyword: "노트북 17인치 화면 크기"
 decision: "17인치는 휴대용이 아니라 데스크탑 대체용으로 접근하고, 무게와 가방 호환성을 먼저 확인한다."
 sourceCheckedAt: 2026-09-24
 models: ["ASUS ROG Strix SCAR 17 (2023)", "ASUS ROG Strix G17 (2023)"]
+image: ../../../../assets/images/posts/laptop-screen-size-17inch.webp
+imageAlt: "홈오피스 책상에 놓인 큰 화면 모니터"
+imageCaption: "큰 화면 노트북 예시 사진입니다."
+imageCredit: "Caspar Camille Rubin"
+imageCreditUrl: "https://unsplash.com/photos/0qvBNep1Y04"
 affiliateLinks: []
 keySpecs:
   - label: "ROG Strix SCAR 17 무게"

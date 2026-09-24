@@ -7,6 +7,11 @@ keyword: "게이밍노트북 추천"
 decision: "게이밍 노트북은 하려는 게임의 공식 권장 사양부터 확인하고, 그래픽카드 등급·화면 주사율·냉각 구조를 함께 본다."
 sourceCheckedAt: 2026-09-24
 models: ["ASUS ROG Strix G16 (2026)", "Lenovo Legion 5"]
+image: ../../../../assets/images/posts/gaming-laptop-recommendation.webp
+imageAlt: "빨간 RGB 조명이 켜진 검은색 키보드"
+imageCaption: "게이밍 키보드 예시 사진입니다."
+imageCredit: "Michelle Ding"
+imageCreditUrl: "https://unsplash.com/photos/sfKigQv7viY"
 affiliateLinks: []
 keySpecs:
   - label: "입문 그래픽카드(RTX 5050/5060)"

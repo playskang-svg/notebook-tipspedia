@@ -7,6 +7,11 @@ keyword: "신입생선물"
 decision: "신입생선물로 노트북을 살지는 학과별 권장 사양 고지 여부와 전공이 아직 확정 전인지부터 확인한다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/freshman-gift-laptop.webp
+imageAlt: "백팩과 노트북, 헤드폰 등이 나란히 놓인 플랫레이 사진"
+imageCaption: "신입생 준비물 예시 사진입니다."
+imageCredit: "Dean Pugh"
+imageCreditUrl: "https://unsplash.com/photos/eNIAipH_Bcs"
 keySpecs:
   - label: "판단 기준 1"
     value: "학교·학과가 권장 사양을 공지했는지"

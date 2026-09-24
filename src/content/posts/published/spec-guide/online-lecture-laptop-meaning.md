@@ -7,6 +7,11 @@ keyword: "인강용 노트북 뜻"
 decision: "'인강용 노트북'은 공식 규격이 아니라 판매 마케팅에서 쓰는 표현이므로, 그 라벨보다 실제 사양표(화면·배터리·무게)를 본다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/online-lecture-laptop-meaning.webp
+imageAlt: "책 더미 옆 책상 위에 놓인 맥북 프로"
+imageCaption: "노트북 예시 사진입니다."
+imageCredit: "freddie marriage"
+imageCreditUrl: "https://unsplash.com/photos/vSchPA-YA_A"
 affiliateLinks: []
 keySpecs:
   - label: "갤럭시북4 프로 360 최대 밝기"

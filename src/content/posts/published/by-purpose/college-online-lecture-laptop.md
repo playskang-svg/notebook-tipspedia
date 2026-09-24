@@ -7,6 +7,11 @@ keyword: "대학생 인강용 노트북 추천"
 decision: "대학생 인강용 노트북은 화면·배터리를 우선하고, 통계·코딩 등 특정 과제 소프트웨어가 있으면 그 요구사양을 추가로 맞춘다."
 sourceCheckedAt: 2026-09-24
 models: ["MacBook Air (M5)", "LG 그램"]
+image: ../../../../assets/images/posts/college-online-lecture-laptop.webp
+imageAlt: "나무 책상 위에 놓인 맥북 프로, 재택·온라인 수업 환경"
+imageCaption: "온라인 강의 수강 환경 예시 사진입니다."
+imageCredit: "Mikey Harris"
+imageCreditUrl: "https://unsplash.com/photos/kw0z6RyvC0s"
 affiliateLinks: []
 keySpecs:
   - label: "화면 밝기 참고 기준(맥북 에어 사례)"

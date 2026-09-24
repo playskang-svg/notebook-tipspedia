@@ -7,6 +7,11 @@ keyword: "대학생 졸업선물"
 decision: "대학생 졸업선물로 노트북을 고를지는 받는 사람이 이미 노트북이 있는지와 전공 실습 소프트웨어 수요부터 확인하고 판단한다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/college-graduation-gift-laptop.webp
+imageAlt: "나무 책상 위 노트북과 커피 머그컵, 메모지가 놓인 모습"
+imageCaption: "노트북 예시 사진입니다."
+imageCredit: "Andrew Neel"
+imageCreditUrl: "https://unsplash.com/photos/cckf4TsHAuw"
 keySpecs:
   - label: "판단 기준 1"
     value: "이미 노트북이 있는지"

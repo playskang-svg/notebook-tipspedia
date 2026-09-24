@@ -7,6 +7,11 @@ keyword: "고등학생 노트북 필요한가요"
 decision: "고등학생에게 노트북이 필요한지는 학교의 디지털기기 활용 정책과 수행평가에서 실제로 쓰는지부터 확인하고 결정한다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/high-school-laptop-necessity.webp
+imageAlt: "창가에 나란히 놓인 빈 교실의 책상과 의자들"
+imageCaption: "교실 예시 사진입니다."
+imageCredit: "Allen Y"
+imageCreditUrl: "https://unsplash.com/photos/rkH8YVmjQ4w"
 affiliateLinks: []
 keySpecs:
   - label: "2026년 3월부터 수업 중 원칙"

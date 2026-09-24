@@ -7,6 +7,11 @@ keyword: "게이밍 노트북 추천 100만원"
 decision: "100만원대 게이밍 노트북은 중급 그래픽카드 한 체급과 15인치 무게·배터리 트레이드오프를 받아들여야 한다."
 sourceCheckedAt: 2026-09-24
 models: ["ASUS TUF Gaming A15", "Lenovo LOQ", "HP Victus 15", "Acer Nitro V 15"]
+image: ../../../../assets/images/posts/gaming-laptop-1million.webp
+imageAlt: "보라색 네온 조명이 켜진 게이밍 책상"
+imageCaption: "게이밍 데스크 예시 사진입니다."
+imageCredit: "Chuck Fortner"
+imageCreditUrl: "https://unsplash.com/photos/LFVBohYmtgc"
 affiliateLinks: []
 keySpecs:
   - label: "100만원 초반 그래픽"

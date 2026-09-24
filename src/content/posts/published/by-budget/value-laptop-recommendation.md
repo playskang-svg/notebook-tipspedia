@@ -7,6 +7,11 @@ keyword: "가성비 노트북 추천"
 decision: "가성비는 가격 대비 사양이 아니라 '내 용도에 필요한 최소 기준을 가장 싸게 채우는 것'으로 정의하고 고른다."
 sourceCheckedAt: 2026-09-24
 models: ["갤럭시북6", "그램북 AI 2026", "아이디어패드 슬림3 15ARP10"]
+image: ../../../../assets/images/posts/value-laptop-recommendation.webp
+imageAlt: "흰색 테이블 위에 놓인 노트북"
+imageCaption: "노트북 예시 사진입니다."
+imageCredit: "Giorgio Trovato"
+imageCreditUrl: "https://unsplash.com/photos/8krX0HkXw8c"
 affiliateLinks: []
 keySpecs:
   - label: "삼성 보급형"

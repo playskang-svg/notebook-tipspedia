@@ -7,6 +7,11 @@ keyword: "성인식선물 추천"
 decision: "성인식선물로 노트북은 수험생활을 막 끝낸 시점이라는 맥락에서 대학 진학 여부와 예산을 함께 본다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/coming-of-age-gift-recommendation.webp
+imageAlt: "빨간 리본이 묶인 흰색 선물 상자와 가위, 테이프"
+imageCaption: "선물 포장 예시 사진입니다."
+imageCredit: "NORTHFOLK"
+imageCreditUrl: "https://unsplash.com/photos/Ts0g6PHe1q0"
 keySpecs:
   - label: "판단 기준 1"
     value: "대학 진학이 확정됐는지"

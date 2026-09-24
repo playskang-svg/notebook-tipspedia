@@ -7,6 +7,11 @@ keyword: "30만원대 노트북 추천"
 decision: "30만원대는 문서·웹 작업 전용으로 기대치를 낮추고, 게임·영상편집 용도는 처음부터 제외한다."
 sourceCheckedAt: 2026-09-24
 models: ["Teclast NEOBOOK N16GO"]
+image: ../../../../assets/images/posts/300k-laptop-recommendation.webp
+imageAlt: "책상 위에 놓인 노트북 한 대, 군더더기 없는 구성"
+imageCaption: "노트북 예시 사진입니다."
+imageCredit: "Faraaz Zuberi"
+imageCreditUrl: "https://unsplash.com/photos/YoIq2GyYcAU"
 affiliateLinks: []
 keySpecs:
   - label: "CPU 등급"

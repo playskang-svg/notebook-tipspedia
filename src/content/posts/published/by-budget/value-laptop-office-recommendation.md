@@ -7,6 +7,11 @@ keyword: "가성비 노트북 추천 사무용"
 decision: "사무용 가성비 노트북은 성능보다 키보드·무게·A/S 접근성을 우선 기준으로 삼는다."
 sourceCheckedAt: 2026-09-24
 models: ["아이디어패드 슬림3 15ARP10", "노트북 플러스2"]
+image: ../../../../assets/images/posts/value-laptop-office-recommendation.webp
+imageAlt: "마우스 옆에 놓인 노트북, 깔끔한 사무 책상"
+imageCaption: "사무용 노트북 예시 사진입니다."
+imageCredit: "Luca Bravo"
+imageCreditUrl: "https://unsplash.com/photos/9l_326FISzk"
 affiliateLinks: []
 keySpecs:
   - label: "사무용 CPU 최소 기준"

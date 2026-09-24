@@ -7,6 +7,11 @@ keyword: "노트북 16인치 화면 크기"
 decision: "16인치는 15인치보다 화면은 확실히 크지만, 베젤이 얇은 최신 모델은 본체 크기가 비슷한 경우가 많아 실제 가로·세로 치수를 비교해야 한다."
 sourceCheckedAt: 2026-09-24
 models: ["Samsung 갤럭시 북4 (15.6형)", "Samsung 갤럭시 북4 울트라 (16형)"]
+image: ../../../../assets/images/posts/laptop-screen-size-16inch.webp
+imageAlt: "갈색 테이블 위에 놓인 맥북 프로"
+imageCaption: "노트북 화면 예시 사진입니다."
+imageCredit: "Kari Shea"
+imageCreditUrl: "https://unsplash.com/photos/1SAnrIxw5OY"
 affiliateLinks: []
 keySpecs:
   - label: "갤럭시북4(15.6형) 무게"

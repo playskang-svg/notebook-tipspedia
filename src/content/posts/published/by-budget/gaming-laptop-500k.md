@@ -7,6 +7,11 @@ keyword: "게이밍 노트북 추천 50만원"
 decision: "50만원대에서 '게이밍 노트북'이라는 표현은 내장 그래픽 수준을 뜻하는 경우가 많아, 실제 사양표의 그래픽 항목을 반드시 확인해야 한다."
 sourceCheckedAt: 2026-09-24
 models: ["HP 255 G9", "Lenovo V15 Gen4 ABP"]
+image: ../../../../assets/images/posts/gaming-laptop-500k.webp
+imageAlt: "화려한 조명 없이 흰색 컴퓨터 키보드만 놓인 모습"
+imageCaption: "노트북 키보드 예시 사진입니다."
+imageCredit: "Sergi Kabrera"
+imageCreditUrl: "https://unsplash.com/photos/2xU7rYxsTiM"
 affiliateLinks: []
 keySpecs:
   - label: "50만원대 그래픽 실태"

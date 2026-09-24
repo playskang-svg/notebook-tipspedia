@@ -7,6 +7,11 @@ keyword: "대학생 노트북 추천"
 decision: "대학생 노트북은 전공의 실습 소프트웨어 요구 여부와 이동 빈도부터 정하고, 그다음 무게·배터리·메모리 기준을 채운다."
 sourceCheckedAt: 2026-09-24
 models: ["LG 그램 AI", "삼성 갤럭시북5", "MacBook Air (M5)"]
+image: ../../../../assets/images/posts/college-student-laptop-recommendation.webp
+imageAlt: "책상 위에서 전원이 켜진 맥북"
+imageCaption: "노트북 예시 사진입니다."
+imageCredit: "Sincerely Media"
+imageCreditUrl: "https://unsplash.com/photos/OOHsoUNRxt8"
 affiliateLinks: []
 keySpecs:
   - label: "문과·상경 계열 최소 메모리"

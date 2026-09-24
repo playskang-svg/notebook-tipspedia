@@ -7,6 +7,11 @@ keyword: "인강용 노트북 추천"
 decision: "인강용 노트북은 화질보다 화면 밝기·눈부심 방지, 배터리 지속시간이 더 중요한 기준이다."
 sourceCheckedAt: 2026-09-24
 models: ["MacBook Air (M5)", "ASUS ROG Strix G16 (2026)"]
+image: ../../../../assets/images/posts/online-lecture-laptop-recommendation.webp
+imageAlt: "나무 책상 위에 놓인 맥북 에어"
+imageCaption: "인강용 노트북 예시 사진입니다."
+imageCredit: "Wouter"
+imageCreditUrl: "https://unsplash.com/photos/yvEkwjSBZIY"
 affiliateLinks: []
 keySpecs:
   - label: "화면 밝기 참고(일반 노트북 사례)"

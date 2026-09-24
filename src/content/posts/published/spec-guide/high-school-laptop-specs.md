@@ -7,6 +7,11 @@ keyword: "고등학생 노트북 사양"
 decision: "고등학생용 사양은 최신 세대 CPU를 고집하기보다 램 8~16GB, SSD 256GB 이상이면 대부분의 용도를 충분히 감당한다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/high-school-laptop-specs.webp
+imageAlt: "교실 책상 위에 놓인 맥북 노트북"
+imageCaption: "교실 노트북 예시 사진입니다."
+imageCredit: "Thomas Park"
+imageCreditUrl: "https://unsplash.com/photos/VdPTlyp60ys"
 affiliateLinks: []
 keySpecs:
   - label: "Windows 11 최소 램"

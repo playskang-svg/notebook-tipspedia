@@ -7,6 +7,11 @@ keyword: "게이밍 노트북 사양 읽는 법"
 decision: "게이밍 노트북 사양표에서는 그래픽카드 모델명과 함께 전력 설정(TGP/TDP) 표기를 같이 봐야 실제 성능을 가늠할 수 있다."
 sourceCheckedAt: 2026-09-24
 models: ["ASUS ROG Strix SCAR 17 (2023)"]
+image: ../../../../assets/images/posts/gaming-laptop-specs-guide.webp
+imageAlt: "짙은 파란색 회로기판을 클로즈업한 모습"
+imageCaption: "그래픽카드 회로기판 예시 사진입니다."
+imageCredit: "Vishnu Mohanan"
+imageCreditUrl: "https://unsplash.com/photos/pfR18JNEMv8"
 affiliateLinks: []
 keySpecs:
   - label: "TGP란"

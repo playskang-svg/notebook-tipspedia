@@ -7,6 +7,11 @@ keyword: "졸업선물 추천"
 decision: "졸업선물 후보에서 노트북은 받는 사람이 고등학교 졸업인지 대학교 졸업인지에 따라 완전히 다른 기준을 적용해야 한다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/graduation-gift-recommendation.webp
+imageAlt: "흰색 상자에 연두색 리본을 묶은 선물 포장"
+imageCaption: "선물 포장 예시 사진입니다."
+imageCredit: "Raelle Cameron"
+imageCreditUrl: "https://unsplash.com/photos/KpWid3vV2nY"
 keySpecs:
   - label: "판단 기준 1"
     value: "고등학교 졸업인지 대학교 졸업인지"
