@@ -11,7 +11,7 @@ export type TagGroup = {
 export const TAG_GROUPS: TagGroup[] = [
   {
     label: "제조사별",
-    tags: ["삼성", "LG", "애플", "레노버", "ASUS", "에이서", "MSI"],
+    tags: ["삼성", "LG", "애플", "레노버", "ASUS", "에이서", "MSI", "HP"],
   },
   {
     label: "제품군",
