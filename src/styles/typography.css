@@ -13,9 +13,7 @@
       @apply text-foreground mb-3;
     }
 
-    h3 {
-      @apply italic;
-    }
+    /* 원본 테마의 h3 기울임은 한글에선 가짜 기울임(oblique)으로 흐려 보여 쓰지 않는다 */
 
     p,
     strong,
@@ -63,6 +61,8 @@
       th,
       td {
         @apply border-border border p-2;
+        /* 좁은 화면에서 한글 단어가 글자 단위로 끊기지 않게(메모/리) 어절 단위로 줄바꿈 */
+        word-break: keep-all;
       }
 
       th {
