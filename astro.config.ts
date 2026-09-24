@@ -41,8 +41,8 @@ export default defineConfig({
   markdown: {
     processor: unified({
       remarkPlugins: [
-        remarkToc,
-        [remarkCollapse, { test: "Table of contents" }],
+        [remarkToc, { heading: "목차", maxDepth: 2 }],
+        [remarkCollapse, { test: "목차", summary: "목차" }],
       ],
       rehypePlugins: [
         rehypeCallouts,
