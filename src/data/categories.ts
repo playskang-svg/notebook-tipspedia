@@ -4,6 +4,7 @@ export const CATEGORY_SLUGS = [
   "spec-guide",
   "model-compare",
   "buying-checklist",
+  "gift-guide",
 ] as const;
 
 export type CategorySlug = (typeof CATEGORY_SLUGS)[number];
@@ -79,6 +80,17 @@ export const CATEGORIES: Record<CategorySlug, CategoryDefinition> = {
     question: "사기 전과 산 뒤에 무엇을 확인해야 손해를 보지 않을까?",
     nextDecision: "구매 시점과 판매처 정하기",
     launchTopics: ["구매 전 확인", "보증·AS", "중고 구매", "배터리 관리"],
+  },
+  "gift-guide": {
+    slug: "gift-guide",
+    name: "선물·시즌 추천",
+    shortDescription:
+      "졸업·입학·취업·성인식처럼 다른 사람에게 줄 노트북을 고르는 상황을 다룹니다.",
+    description:
+      "본인이 쓸 노트북이 아니라 선물로 줄 노트북을 고르는 경우를 다룹니다. 받는 사람의 용도를 먼저 확인하고, 노트북이 그 상황에서 실제로 좋은 선택인지부터 판단합니다.",
+    question: "이 사람에게 노트북이 좋은 선물이 맞을까?",
+    nextDecision: "받는 사람의 용도를 확인해 by-purpose·by-budget으로 좁히기",
+    launchTopics: ["졸업선물", "신입생선물", "취업선물", "성인식선물"],
   },
 };
 
