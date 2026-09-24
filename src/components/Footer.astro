@@ -23,12 +23,37 @@ const footerLinks = [
   { path: "terms", label: "이용약관" },
   { path: "contact", label: "문의" },
 ];
+
+// tipspedia.kr 계열 자매 사이트 — 헤더 nav에도 같은 두 곳이 걸려 있다.
+const siteLinks = [
+  { href: "https://gajun.kr", label: "가전비교연구소" },
+  { href: "https://present.tipspedia.kr", label: "선물저널" },
+];
 ---
 
 <footer
   class:list={["app-layout", { "mt-auto": !noMarginTop }, className]}
   {...attrs}
 >
+  <div class="border-border border-t py-6 sm:py-4">
+    <nav aria-label="관련 사이트" class="flex flex-wrap items-center gap-3">
+      <span class="text-muted-foreground text-sm font-semibold">
+        함께 보면 좋은 사이트
+      </span>
+      {
+        siteLinks.map(link => (
+          <a
+            href={link.href}
+            target="_blank"
+            rel="noopener"
+            class="border-accent text-accent hover:bg-accent rounded-full border px-3 py-1 text-sm font-medium no-underline hover:text-white"
+          >
+            {link.label} ↗
+          </a>
+        ))
+      }
+    </nav>
+  </div>
   <div
     class="border-border flex flex-col items-center justify-between gap-3 border-t py-6 sm:flex-row-reverse sm:py-4"
   >
