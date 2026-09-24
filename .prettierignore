@@ -1,0 +1,19 @@
+# Ignore everything
+/*
+
+# Except these files & folders
+!/src
+!/public
+!/.github
+!tsconfig.json
+!astro.config.ts
+!package.json
+!.prettierrc
+!eslint.config.js
+!README.md
+!.vscode
+
+# Ignore MDX files
+*.mdx
+# 원본(~/dev/skill/autopub_f)을 그대로 복사해 둔 스크립트
+/.github/autopub_f

@@ -1,0 +1,35 @@
+/* Register design tokens for Tailwind v4 */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --font-app:
+    Pretendard, "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+
+/* Light theme values */
+:root,
+[data-theme="light"] {
+  --background: #fffdf8;
+  --foreground: #222520;
+  --accent: #176b4d;
+  --accent-foreground: #ffffff;
+  --muted: #e8eee9;
+  --muted-foreground: #68736c;
+  --border: #e1e7e2;
+}
+
+/* Dark theme values */
+[data-theme="dark"] {
+  --background: #18211d;
+  --foreground: #eef3ef;
+  --accent: #7ad6ad;
+  --accent-foreground: #ffffff;
+  --muted: #2a3831;
+  --muted-foreground: #b2c0b8;
+  --border: #43574c;
+}
