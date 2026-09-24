@@ -8,6 +8,24 @@ decision: "들고 다니는 시간이 길면 13형, 한자리에서 화면을 �
 sourceCheckedAt: 2026-09-24
 models: ["MacBook Air 13 (M5)", "MacBook Air 15 (M5)"]
 featured: true
+image: ../../../../assets/images/posts/macbook-air-13-vs-15.webp
+imageAlt: "나무 책상 위에 덮개를 닫은 채 놓인 미드나이트 색상 맥북 에어"
+imageCaption: "맥북 에어(미드나이트) 예시 사진입니다. 촬영된 제품의 세대는 확인되지 않았습니다."
+imageCredit: "Yudhajit Ghosh"
+imageCreditUrl: "https://unsplash.com/photos/WGFQscKlxgQ"
+keySpecs:
+  - label: "칩"
+    value: "M5 10코어 CPU (13형 기본만 8코어 GPU)"
+  - label: "기본 메모리·저장"
+    value: "16GB · 512GB (둘 다 같음)"
+  - label: "화면 (13형 / 15형)"
+    value: "34.5cm / 38.9cm"
+  - label: "무게 (13형 / 15형)"
+    value: "1.23kg / 1.51kg"
+  - label: "사용 시간 (애플 발표)"
+    value: "동영상 최대 18시간 (둘 다 같음)"
+  - label: "시작 가격 (13형 / 15형)"
+    value: "₩2,190,000 / ₩2,490,000"
 tags: ["맥북 에어", "M5", "노트북 화면 크기"]
 ---
 

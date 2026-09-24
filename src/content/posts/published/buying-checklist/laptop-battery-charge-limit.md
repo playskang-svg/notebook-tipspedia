@@ -7,6 +7,24 @@ keyword: "노트북 배터리 80% 충전"
 decision: "충전기를 오래 꽂아 두고 쓰면 제조사 충전 한도 기능을 켜고, 장기 보관할 때는 50% 정도로 맞춰 둔다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/laptop-battery-charge-limit.webp
+imageAlt: "흰 탁자 위에 케이블과 함께 놓인 흰색 노트북 전원 어댑터"
+imageCaption: "노트북 전원 어댑터 예시 사진입니다."
+imageCredit: "Homemade Media"
+imageCreditUrl: "https://unsplash.com/photos/6l5z2EPrnFc"
+keySpecs:
+  - label: "삼성 갤럭시 북"
+    value: "배터리 보호 50~90% (Windows 11)"
+  - label: "LG 그램"
+    value: "배터리 수명 연장 80%"
+  - label: "맥북"
+    value: "충전 한도 80~100% (macOS Tahoe 26.4+)"
+  - label: "맥북 권장 온도"
+    value: "10~35°C에서 작동"
+  - label: "장기 보관"
+    value: "약 50% 충전 후 전원 끄기"
+  - label: "맥북 에어 최대 사이클"
+    value: "1,000회 (M1 이후)"
 tags: ["노트북 배터리", "배터리 수명", "충전 한도"]
 ---
 

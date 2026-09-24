@@ -7,6 +7,24 @@ keyword: "노트북 램 8GB 16GB"
 decision: "새로 사는 노트북은 16GB를 기준으로 잡고, 문서·웹만 쓰고 예산이 빠듯할 때만 8GB를 고려한다."
 sourceCheckedAt: 2026-09-24
 models: ["MacBook Neo", "MacBook Air 13 (M5)"]
+image: ../../../../assets/images/posts/laptop-ram-8gb-vs-16gb.webp
+imageAlt: "흰 바탕 위에 놓인 초록색 노트북용 램 모듈(SO-DIMM)"
+imageCaption: "노트북용 램 모듈(SO-DIMM) 예시 사진입니다. 맥북처럼 메모리가 기판에 붙어 나오는 노트북에는 이런 슬롯이 없습니다."
+imageCredit: "William Warby"
+imageCreditUrl: "https://unsplash.com/photos/wtvfu6_d1E4"
+keySpecs:
+  - label: "Windows 11 최소"
+    value: "4GB"
+  - label: "Copilot+ PC 요건"
+    value: "16GB"
+  - label: "롤 권장(Windows)"
+    value: "4GB"
+  - label: "롤 macOS"
+    value: "통합 메모리 8GB"
+  - label: "맥북 네오"
+    value: "8GB 고정"
+  - label: "맥북 에어(M5)"
+    value: "16GB부터 (24·32GB 선택)"
 tags: ["노트북 램", "메모리 용량", "Copilot+ PC"]
 ---
 

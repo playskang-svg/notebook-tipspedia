@@ -14,6 +14,24 @@ models:
     "MacBook Pro 14 (M5)",
   ]
 featured: true
+image: ../../../../assets/images/posts/macbook-price-guide.webp
+imageAlt: "흰 탁자 위에 화면을 연 채 뒷면이 보이는 스타라이트 색상 맥북 에어"
+imageCaption: "맥북 에어(스타라이트) 예시 사진입니다. 촬영된 제품의 세대는 확인되지 않았습니다."
+imageCredit: "Triyansh Gill"
+imageCreditUrl: "https://unsplash.com/photos/qnhuX2HKETk"
+keySpecs:
+  - label: "맥북 네오"
+    value: "₩1,190,000부터 · 8GB · A18 Pro"
+  - label: "맥북 에어 13"
+    value: "₩2,190,000부터 · 16GB · M5"
+  - label: "맥북 에어 15"
+    value: "₩2,490,000부터 · 16GB · M5"
+  - label: "맥북 프로 14"
+    value: "₩3,290,000부터 · M5"
+  - label: "맥북 프로 M5 Pro"
+    value: "₩4,190,000부터 (14형)"
+  - label: "맥북 프로 M5 Max"
+    value: "₩6,990,000부터 (14형)"
 tags: ["맥북", "노트북 예산", "맥북 네오"]
 ---
 

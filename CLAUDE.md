@@ -21,6 +21,7 @@
 | `src/lib/affiliate.ts` · `data/affiliate-links.json` · `scripts/sync-affiliate-links.mjs` | affiliatelink 중앙 저장소 연동(템플릿 그대로 복사) |
 | `src/lib/rehype-affiliate-rel.mjs` | 본문의 제휴 URL에 `rel="sponsored nofollow noopener noreferrer"` 자동 부여 |
 | `src/utils/ogFonts.ts` · `src/og-fonts/` | OG 이미지(satori)용 Pretendard WOFF — 빌드 때만 읽고 방문자에겐 보내지 않는다 |
+| `src/lib/rehype-table-wrap.mjs` | 본문 표를 가로 스크롤 틀(`.table-wrap`)로 감싼다. 표 디자인은 `src/styles/typography.css` |
 | `scripts/validate-content.mjs` | 콘텐츠 게이트: WebP 전용 + 공개 글 본문 공백 제외 2,000자 + 출처 2곳 |
 
 주의할 점:
@@ -52,6 +53,7 @@ npm run sync:affiliate   # ../affiliatelink/data/affiliate-links.json → data/ 
 
 ## 지켜야 할 것
 
+- 대표 사진은 Unsplash에서 골라 1200×675 WebP로 줄여 넣고 작가를 표기한다(`imageCredit`·`imageCreditUrl`, 없으면 빌드 실패). 세대를 확인할 수 없는 제품 사진은 캡션에 "예시 사진"이라고 밝힌다. 사람이 나오면 한국인만. 글 머리 "핵심 사양" 카드는 `keySpecs`(짝수 개).
 - **사양은 제조사 공식 사양표, 부품 설명은 부품사 공식 자료로 확인한 것만.** 확인일(`sourceCheckedAt`)과 출처(`## 확인한 출처` 2곳 이상)를 남긴다. 지어낸 사용 후기·체감 평가·인물·숫자 금지("써 보니" 금지).
 - **제휴 링크는 affiliatelink `link_key`로만.** frontmatter `affiliateLinks`에 key가 하나라도 있으면 글 첫머리에 쿠팡 파트너스 고지 문구가 자동으로 붙는다. 본문에 제휴 URL을 넣었는데 frontmatter를 비우면 고지가 빠진다 — 반드시 둘 다. 없는 key·retired key는 빌드가 막는다. 쿠팡 access/secret key 같은 자격증명은 이 저장소에 넣지 않는다.
 - **새 글 주제는 `goldkey`로 고른다.** 월 검색량 300 미만은 쓰지 않는다(팁스피디아와 같은 기준). 포스팅당 메인 키워드 1개(`keyword:`)·연관 키워드 2~3개, 기존 글의 `keyword:`와 겹치지 않게.

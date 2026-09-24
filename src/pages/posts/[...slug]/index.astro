@@ -1,5 +1,6 @@
 ---
 import { type CollectionEntry, getCollection, render } from "astro:content";
+import { Image } from "astro:assets";
 import PostLayout from "@/layouts/PostLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
@@ -78,6 +79,12 @@ const {
   decision,
   sourceCheckedAt,
   affiliateLinks,
+  keySpecs,
+  image,
+  imageAlt,
+  imageCaption,
+  imageCredit,
+  imageCreditUrl,
   hideEditPost,
 } = post.data;
 
@@ -171,6 +178,61 @@ const ogImage = ogImageUrl
       <EditPost {hideEditPost} {post} class="max-sm:hidden" />
     </div>
 
+    {
+      image && (
+        <figure class="mt-6">
+          <Image
+            src={image}
+            alt={imageAlt ?? ""}
+            loading="eager"
+            fetchpriority="high"
+            class="border-border aspect-video w-full rounded-xl border object-cover"
+          />
+          <figcaption class="text-muted-foreground mt-2 text-xs leading-5">
+            {imageCaption && <span>{imageCaption} </span>}
+            사진:{" "}
+            <a
+              href={imageCreditUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-dashed underline-offset-2"
+            >
+              {imageCredit}
+            </a>
+            {imageCreditUrl?.includes("unsplash.com") && " / Unsplash"}
+          </figcaption>
+        </figure>
+      )
+    }
+
+    {
+      keySpecs.length > 0 && (
+        <section
+          aria-labelledby="key-specs-title"
+          class="border-border mt-6 overflow-hidden rounded-xl border"
+        >
+          <h2
+            id="key-specs-title"
+            class="border-border bg-muted/40 border-b px-4 py-2.5 text-sm font-bold"
+          >
+            핵심 사양 한눈에
+          </h2>
+          <dl class="bg-border grid grid-cols-2 gap-px">
+            {keySpecs.map(spec => (
+              <div class="bg-background px-4 py-3">
+                <dt class="text-muted-foreground text-xs font-medium">
+                  {spec.label}
+                </dt>
+                <dd class="mt-1 text-[0.9375rem] leading-6 font-semibold [word-break:keep-all] tabular-nums">
+                  {spec.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )
+    }
+
     <div class="border-border bg-muted/25 mt-6 rounded-xl border p-4 sm:p-5">
       <p class="text-muted-foreground text-sm font-semibold">
         이 글이 해결하는 문제
@@ -262,7 +324,10 @@ const ogImage = ogImageUrl
 
   function addHeadingLinks() {
     const headings = Array.from(
-      document.querySelectorAll("h2, h3, h4, h5, h6")
+      // 본문 제목에만 앵커를 단다(글 머리 "핵심 사양" 카드 제목 제외)
+      document.querySelectorAll(
+        "#article h2, #article h3, #article h4, #article h5, #article h6"
+      )
     );
     for (const heading of headings) {
       heading.classList.add("group");
