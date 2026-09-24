@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "tipspedia-kr"
+  },
+  "targets": {
+    "tipspedia-kr": {
+      "hosting": {
+        "notebook": ["notebook-tipspedia-kr"]
+      }
+    }
+  }
+}

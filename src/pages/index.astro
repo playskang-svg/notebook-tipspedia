@@ -1,0 +1,161 @@
+---
+import { getCollection } from "astro:content";
+import { getRelativeLocaleUrl } from "astro:i18n";
+import IconArrowRight from "@/assets/icons/IconArrowRight.svg";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import Card from "@/components/Card.astro";
+import LinkButton from "@/components/LinkButton.astro";
+import { getSortedPosts } from "@/utils/getSortedPosts";
+import { categoryList } from "@/data/categories";
+import config from "@/config";
+
+const posts = await getCollection("posts");
+const sortedPosts = getSortedPosts(posts);
+const recentPosts = sortedPosts.slice(0, config.posts.perIndex);
+const locale = Astro.currentLocale ?? config.site.lang;
+const homePath = getRelativeLocaleUrl(locale, "");
+---
+
+<Layout>
+  <Header />
+  <main
+    id="main-content"
+    data-layout="index"
+    data-home-path={homePath}
+    class="app-layout my-1"
+  >
+    <section class="border-border border-b py-12 sm:py-16">
+      <p class="text-accent mb-3 text-sm font-bold tracking-[0.16em]">
+        노트북피디아 · 노트북 추천
+      </p>
+      <h1
+        class="max-w-2xl text-4xl leading-tight font-bold tracking-tight sm:text-5xl"
+      >
+        비싼 노트북보다<br class="hidden sm:block" /> 내 용도에 맞는 노트북
+      </h1>
+      <p class="text-muted-foreground mt-5 max-w-2xl text-lg leading-8">
+        쓰임새와 예산부터 정하고, 그 조건에 필요한 사양을 제조사 공식 사양표로
+        확인해 고릅니다. 직접 써 본 척하는 후기 없이 확인한 사실만 적습니다.
+      </p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <LinkButton
+          href={getRelativeLocaleUrl(locale, "categories")}
+          class="bg-accent text-accent-foreground rounded-full px-5 py-3 font-semibold no-underline"
+        >
+          용도부터 고르기
+          <IconArrowRight class="inline-block" />
+        </LinkButton>
+        <LinkButton
+          href={getRelativeLocaleUrl(locale, "search")}
+          class="border-border rounded-full border px-5 py-3 font-semibold no-underline"
+        >
+          모델·사양 검색
+        </LinkButton>
+      </div>
+    </section>
+
+    <section class="py-12">
+      <div class="mb-6">
+        <p class="text-accent text-sm font-semibold">고르는 기준별 탐색</p>
+        <h2 class="mt-1 text-2xl font-bold sm:text-3xl">
+          무엇부터 정하고 싶으세요?
+        </h2>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2">
+        {
+          categoryList.map(category => (
+            <a
+              href={`/categories/${category.slug}/`}
+              class="border-border group hover:border-accent rounded-2xl border p-5 no-underline transition hover:-translate-y-0.5"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="text-foreground text-xl font-bold">
+                  {category.name}
+                </h3>
+                <span class="text-accent" aria-hidden="true">
+                  →
+                </span>
+              </div>
+              <p class="text-muted-foreground mt-3 leading-7">
+                {category.shortDescription}
+              </p>
+              <p class="text-foreground mt-4 text-sm font-medium">
+                {category.launchTopics.join(" · ")}
+              </p>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="border-border border-y py-10">
+      <h2 class="text-2xl font-bold">노트북피디아가 고르는 순서</h2>
+      <ol class="mt-6 grid gap-4 sm:grid-cols-3">
+        <li class="bg-muted/30 rounded-xl p-5">
+          <strong class="text-accent block text-sm">01 용도·예산</strong>
+          <span class="mt-2 block leading-7"
+            >어디에 쓸지, 얼마까지 쓸지부터 정합니다.</span
+          >
+        </li>
+        <li class="bg-muted/30 rounded-xl p-5">
+          <strong class="text-accent block text-sm">02 필요한 사양</strong>
+          <span class="mt-2 block leading-7"
+            >그 용도에 실제로 필요한 CPU·메모리·무게·배터리 기준을 정합니다.</span
+          >
+        </li>
+        <li class="bg-muted/30 rounded-xl p-5">
+          <strong class="text-accent block text-sm">03 모델 비교</strong>
+          <span class="mt-2 block leading-7"
+            >기준을 만족하는 모델을 공식 사양표로 비교하고 판매처는 마지막에
+            확인합니다.</span
+          >
+        </li>
+      </ol>
+    </section>
+
+    <section class="py-12">
+      <h2 class="text-2xl font-bold">최근 발행 글</h2>
+      {
+        recentPosts.length > 0 ? (
+          <ul class="mt-4">
+            {recentPosts.map(post => (
+              <Card variant="h3" {...post} />
+            ))}
+          </ul>
+        ) : (
+          <div class="border-border mt-5 rounded-2xl border border-dashed p-6">
+            <p class="font-semibold">첫 노트북 가이드를 준비하고 있습니다.</p>
+            <p class="text-muted-foreground mt-2 leading-7">
+              공식 사양과 가격을 확인하지 않은 추천은 먼저 노출하지 않습니다.
+              확인이 끝난 글부터 순서대로 발행합니다.
+            </p>
+          </div>
+        )
+      }
+      {
+        sortedPosts.length > config.posts.perIndex && (
+          <div class="mt-8 text-center">
+            <LinkButton href={getRelativeLocaleUrl(locale, "posts")}>
+              전체 글 보기
+              <IconArrowRight class="inline-block" />
+            </LinkButton>
+          </div>
+        )
+      }
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<script>
+  document.addEventListener("astro:page-load", () => {
+    const indexLayout = (document.querySelector("#main-content") as HTMLElement)
+      ?.dataset;
+    const baseRoot = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+    if (indexLayout?.layout) {
+      sessionStorage.setItem("backUrl", indexLayout.homePath ?? baseRoot);
+    }
+  });
+</script>

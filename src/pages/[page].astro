@@ -1,0 +1,45 @@
+---
+import { getEntry, render } from "astro:content";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Breadcrumb from "@/components/Breadcrumb.astro";
+import Main from "@/components/Main.astro";
+import Footer from "@/components/Footer.astro";
+import config from "@/config";
+
+export function getStaticPaths() {
+  // 소개(about)는 about.astro가 따로 그린다. 나머지 정책·안내 문서는 여기서 한 번에.
+  // (getStaticPaths는 따로 떼어 실행되므로 목록을 함수 안에 둔다)
+  return ["editorial", "privacy", "terms", "contact"].map(page => ({
+    params: { page },
+  }));
+}
+
+const { page } = Astro.params;
+const entry = await getEntry("pages", page);
+
+if (!entry) {
+  throw new Error(
+    `Missing content entry: \`${page}.md\` in \`src/content/pages/\``
+  );
+}
+
+const { Content } = await render(entry);
+---
+
+<Layout
+  title={`${entry.data.title} | ${config.site.title}`}
+  description={entry.data.description}
+  ogImage={entry.data.ogImage}
+  canonicalURL={entry.data.canonicalURL}
+>
+  <Header />
+
+  <Breadcrumb />
+
+  <Main pageTitle={entry.data.title} class="app-prose">
+    <Content />
+  </Main>
+
+  <Footer />
+</Layout>
