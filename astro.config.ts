@@ -14,6 +14,7 @@ import {
 import { transformerFileName } from "./src/utils/transformers/fileName";
 import config from "./astro-paper.config";
 import rehypeTableScope from "./src/lib/rehype-table-scope.mjs";
+import rehypeTableWrap from "./src/lib/rehype-table-wrap.mjs";
 import rehypeAffiliateRel from "./src/lib/rehype-affiliate-rel.mjs";
 
 import { passthroughImageService } from "astro/config";
@@ -43,7 +44,12 @@ export default defineConfig({
         remarkToc,
         [remarkCollapse, { test: "Table of contents" }],
       ],
-      rehypePlugins: [rehypeCallouts, rehypeTableScope, rehypeAffiliateRel],
+      rehypePlugins: [
+        rehypeCallouts,
+        rehypeTableScope,
+        rehypeTableWrap,
+        rehypeAffiliateRel,
+      ],
     }),
     shikiConfig: {
       themes: { light: "min-light", dark: "night-owl" },

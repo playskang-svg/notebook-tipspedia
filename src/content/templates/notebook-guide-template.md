@@ -11,6 +11,16 @@ decision: "전공 프로그램의 권장 사양을 먼저 확인하고, 그 기�
 sourceCheckedAt: 2026-09-24 # 사양·가격을 공식 출처에서 확인한 날짜
 models: [] # 글에서 비교하는 정확한 공식 모델명. 예: ["LG 그램 15 (15Z90T)", "삼성 갤럭시 북5 프로"]
 affiliateLinks: [] # affiliatelink의 link_key. 하나라도 넣으면 글 첫머리에 쿠팡 파트너스 고지가 자동으로 붙는다
+# 대표 사진(선택) — CONTENT_GUIDE.md "대표 사진" 참고. image를 넣으면 아래 세 항목 필수
+# image: ../../../../assets/images/posts/<slug>.webp
+# imageAlt: ""
+# imageCaption: ""
+# imageCredit: ""
+# imageCreditUrl: "https://unsplash.com/photos/<id>"
+# 핵심 사양 카드(선택) — 짝수 개
+# keySpecs:
+#   - label: ""
+#     value: ""
 tags: ["대학생 노트북", "노트북 무게"]
 draft: true # 게이트(2,000자·출처 2곳)를 통과하면 지운다
 ---

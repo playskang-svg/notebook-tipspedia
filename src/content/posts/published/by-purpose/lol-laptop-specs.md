@@ -7,6 +7,24 @@ keyword: "롤 노트북 사양"
 decision: "롤이 주 용도면 권장 사양(Core i5-8250 급, 램 4GB, DX11 그래픽)을 넉넉히 넘는 x64 윈도우 노트북을 고르고, ARM 윈도우 노트북은 피한다."
 sourceCheckedAt: 2026-09-24
 models: []
+image: ../../../../assets/images/posts/lol-laptop-specs.webp
+imageAlt: "어두운 책상 위에 펼쳐진 게이밍 노트북과 외장 키보드, 마우스, 헤드폰을 위에서 내려다본 모습"
+imageCaption: "게이밍 노트북 예시 사진입니다."
+imageCredit: "Mahavir Shah"
+imageCreditUrl: "https://unsplash.com/photos/gtZxq2Rpa_Y"
+keySpecs:
+  - label: "권장 CPU"
+    value: "Intel Core i5-8250 / AMD Ryzen 3 1200"
+  - label: "권장 GPU"
+    value: "GeForce 560 / Radeon HD 6950 / Intel UHD 630"
+  - label: "권장 램"
+    value: "4GB"
+  - label: "권장 저장 공간"
+    value: "SSD 여유 16GB"
+  - label: "ARM(스냅드래곤)"
+    value: "지원되지 않음"
+  - label: "macOS 최소"
+    value: "Apple M1 · 통합 메모리 8GB"
 tags: ["롤 노트북", "게임용 노트북", "노트북 사양"]
 ---
 
