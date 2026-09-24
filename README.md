@@ -3,7 +3,7 @@
 용도와 예산에 맞는 노트북을 제조사 공식 사양으로 비교해 고르는 법을 정리하는 사이트.
 
 - 테마: [blog0001](https://github.com/playskang-svg/blog0001) (AstroPaper v6 기반, MIT) — 웹폰트 없이 시스템 한글 폰트를 써서 가볍다
-- 배포: Firebase Hosting (`tipspedia-kr` 프로젝트의 `notebook-tipspedia-kr` 사이트), main 머지 시 자동
+- 배포: Cloudflare Workers (`notebook-tipspedia`, 정적 에셋), main 머지 시 자동 — 저장소 시크릿 `CLOUDFLARE_API_TOKEN`·`CLOUDFLARE_ACCOUNT_ID` 필요
 - 제휴 링크: [affiliatelink](https://github.com/playskang-svg/affiliatelink) 중앙 저장소의 `link_key`
 
 ```bash

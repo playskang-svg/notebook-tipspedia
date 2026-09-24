@@ -19,12 +19,6 @@ export default [
   },
   { rules: { "no-console": "error" } },
   {
-    ignores: [
-      "dist/**",
-      ".astro/**",
-      "public/pagefind/**",
-      // autopub_f 원본을 그대로 복사해 둔 CLI 스크립트(콘솔 출력이 본업)
-      ".github/autopub_f/**",
-    ],
+    ignores: ["dist/**", ".astro/**", "public/pagefind/**", ".wrangler/**"],
   },
 ];
