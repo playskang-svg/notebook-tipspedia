@@ -21,6 +21,9 @@ keySpecs:
     value: "예산이 얼마인지"
   - label: "판단 기준 4"
     value: "이미 쓰던 노트북이 있는지"
+affiliateLinks:
+  - "notebook-macbook-air-m5"
+  - "notebook-galaxy-book6"
 tags: ["성인식선물", "대학생"]
 ---
 

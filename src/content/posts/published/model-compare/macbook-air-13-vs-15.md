@@ -26,6 +26,8 @@ keySpecs:
     value: "동영상 최대 18시간 (둘 다 같음)"
   - label: "시작 가격 (13형 / 15형)"
     value: "₩2,190,000 / ₩2,490,000"
+affiliateLinks:
+  - "notebook-macbook-air-m5"
 tags: ["맥북 에어", "M5", "노트북 화면 크기", "애플"]
 ---
 

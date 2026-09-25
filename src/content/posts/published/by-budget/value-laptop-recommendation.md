@@ -12,7 +12,10 @@ imageAlt: "흰색 테이블 위에 놓인 노트북"
 imageCaption: "노트북 예시 사진입니다."
 imageCredit: "Giorgio Trovato"
 imageCreditUrl: "https://unsplash.com/photos/8krX0HkXw8c"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-galaxy-book6"
+  - "notebook-lg-gram"
+  - "notebook-lenovo-ideapad-slim3"
 keySpecs:
   - label: "삼성 보급형"
     value: "갤럭시북6 · 119만원부터 (코어3 304 · 8GB · 256GB)"

@@ -21,6 +21,9 @@ keySpecs:
     value: "이미 노트북이 있는지"
   - label: "판단 기준 4"
     value: "예산이 얼마인지"
+affiliateLinks:
+  - "notebook-macbook-air-m5"
+  - "notebook-galaxy-book6"
 tags: ["졸업선물"]
 ---
 

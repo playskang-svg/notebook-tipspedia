@@ -12,7 +12,9 @@ imageAlt: "짙은 파란색 회로기판을 클로즈업한 모습"
 imageCaption: "그래픽카드 회로기판 예시 사진입니다."
 imageCredit: "Vishnu Mohanan"
 imageCreditUrl: "https://unsplash.com/photos/pfR18JNEMv8"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-asus-rog-strix"
+  - "notebook-gaming-general"
 keySpecs:
   - label: "TGP란"
     value: "그래픽카드가 쓸 수 있는 최대 전력(W)"

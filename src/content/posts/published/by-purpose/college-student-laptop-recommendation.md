@@ -12,7 +12,10 @@ imageAlt: "책상 위에서 전원이 켜진 맥북"
 imageCaption: "노트북 예시 사진입니다."
 imageCredit: "Sincerely Media"
 imageCreditUrl: "https://unsplash.com/photos/OOHsoUNRxt8"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-lg-gram"
+  - "notebook-galaxy-book5"
+  - "notebook-macbook-air-m5"
 keySpecs:
   - label: "문과·상경 계열 최소 메모리"
     value: "16GB"

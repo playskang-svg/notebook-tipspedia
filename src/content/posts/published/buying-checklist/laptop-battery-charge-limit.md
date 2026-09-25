@@ -25,6 +25,9 @@ keySpecs:
     value: "약 50% 충전 후 전원 끄기"
   - label: "맥북 에어 최대 사이클"
     value: "1,000회 (M1 이후)"
+affiliateLinks:
+  - "notebook-stand"
+  - "notebook-cooling-pad"
 tags: ["노트북 배터리", "배터리 수명", "충전 한도", "삼성", "LG", "애플"]
 ---
 

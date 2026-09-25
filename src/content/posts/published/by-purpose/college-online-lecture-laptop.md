@@ -12,7 +12,9 @@ imageAlt: "나무 책상 위에 놓인 맥북 프로, 재택·온라인 수업 �
 imageCaption: "온라인 강의 수강 환경 예시 사진입니다."
 imageCredit: "Mikey Harris"
 imageCreditUrl: "https://unsplash.com/photos/kw0z6RyvC0s"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-macbook-air-m5"
+  - "notebook-lg-gram"
 keySpecs:
   - label: "화면 밝기 참고 기준(맥북 에어 사례)"
     value: "500니트"

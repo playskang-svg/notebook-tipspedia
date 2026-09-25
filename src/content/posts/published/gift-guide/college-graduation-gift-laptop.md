@@ -21,6 +21,9 @@ keySpecs:
     value: "대학원 진학 여부"
   - label: "판단 기준 4"
     value: "예산이 얼마인지"
+affiliateLinks:
+  - "notebook-macbook-air-m5"
+  - "notebook-galaxy-book6"
 tags: ["대학생", "졸업선물"]
 ---
 

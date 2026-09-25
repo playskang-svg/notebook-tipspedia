@@ -12,7 +12,9 @@ imageAlt: "나무 책상 위에 놓인 맥북 에어"
 imageCaption: "인강용 노트북 예시 사진입니다."
 imageCredit: "Wouter"
 imageCreditUrl: "https://unsplash.com/photos/yvEkwjSBZIY"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-macbook-air-m5"
+  - "notebook-lg-gram"
 keySpecs:
   - label: "화면 밝기 참고(일반 노트북 사례)"
     value: "500니트"

@@ -12,7 +12,8 @@ imageAlt: "책 더미 옆 책상 위에 놓인 맥북 프로"
 imageCaption: "노트북 예시 사진입니다."
 imageCredit: "freddie marriage"
 imageCreditUrl: "https://unsplash.com/photos/vSchPA-YA_A"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-macbook-air-m5"
 keySpecs:
   - label: "갤럭시북4 프로 360 최대 밝기"
     value: "400nit"

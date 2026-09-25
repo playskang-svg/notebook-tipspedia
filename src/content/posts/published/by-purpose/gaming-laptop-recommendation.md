@@ -12,7 +12,10 @@ imageAlt: "빨간 RGB 조명이 켜진 검은색 키보드"
 imageCaption: "게이밍 키보드 예시 사진입니다."
 imageCredit: "Michelle Ding"
 imageCreditUrl: "https://unsplash.com/photos/sfKigQv7viY"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-asus-rog-strix"
+  - "notebook-asus-tuf-gaming"
+  - "notebook-lenovo-legion5"
 keySpecs:
   - label: "입문 그래픽카드(RTX 5050/5060)"
     value: "8GB GDDR7"

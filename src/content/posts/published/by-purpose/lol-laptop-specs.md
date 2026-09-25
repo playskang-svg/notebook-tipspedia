@@ -25,6 +25,8 @@ keySpecs:
     value: "지원되지 않음"
   - label: "macOS 최소"
     value: "Apple M1 · 통합 메모리 8GB"
+affiliateLinks:
+  - "notebook-gaming-general"
 tags: ["롤 노트북", "게임용 노트북", "노트북 사양"]
 ---
 

@@ -12,7 +12,8 @@ imageAlt: "교실 책상 위에 놓인 맥북 노트북"
 imageCaption: "교실 노트북 예시 사진입니다."
 imageCredit: "Thomas Park"
 imageCreditUrl: "https://unsplash.com/photos/VdPTlyp60ys"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-samsung-plus2"
 keySpecs:
   - label: "Windows 11 최소 램"
     value: "4GB"

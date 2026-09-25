@@ -12,7 +12,8 @@ imageAlt: "화려한 조명 없이 흰색 컴퓨터 키보드만 놓인 모습"
 imageCaption: "노트북 키보드 예시 사진입니다."
 imageCredit: "Sergi Kabrera"
 imageCreditUrl: "https://unsplash.com/photos/2xU7rYxsTiM"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-gaming-general"
 keySpecs:
   - label: "50만원대 그래픽 실태"
     value: "대부분 내장 그래픽(Radeon Vega 7·Iris Xe), 외장 GPU는 드묾"

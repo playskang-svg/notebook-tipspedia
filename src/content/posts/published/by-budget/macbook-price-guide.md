@@ -32,6 +32,8 @@ keySpecs:
     value: "₩4,190,000부터 (14형)"
   - label: "맥북 프로 M5 Max"
     value: "₩6,990,000부터 (14형)"
+affiliateLinks:
+  - "notebook-macbook-air-m5"
 tags: ["맥북", "노트북 예산", "맥북 네오", "애플"]
 ---
 

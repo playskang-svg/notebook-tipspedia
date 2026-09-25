@@ -21,6 +21,9 @@ keySpecs:
     value: "무게·배터리가 중요한 직무인지"
   - label: "판단 기준 4"
     value: "예산이 사무용 기준에 맞는지"
+affiliateLinks:
+  - "notebook-macbook-air-m5"
+  - "notebook-galaxy-book6"
 tags: ["취업선물", "사무용"]
 ---
 

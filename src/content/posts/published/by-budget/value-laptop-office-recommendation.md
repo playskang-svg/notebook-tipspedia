@@ -12,7 +12,9 @@ imageAlt: "마우스 옆에 놓인 노트북, 깔끔한 사무 책상"
 imageCaption: "사무용 노트북 예시 사진입니다."
 imageCredit: "Luca Bravo"
 imageCreditUrl: "https://unsplash.com/photos/9l_326FISzk"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-lenovo-ideapad-slim3"
+  - "notebook-samsung-plus2"
 keySpecs:
   - label: "사무용 CPU 최소 기준"
     value: "인텔 코어 i3~i5급 또는 라이젠5급이면 충분"

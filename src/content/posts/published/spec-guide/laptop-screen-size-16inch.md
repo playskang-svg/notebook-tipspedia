@@ -12,7 +12,8 @@ imageAlt: "갈색 테이블 위에 놓인 맥북 프로"
 imageCaption: "노트북 화면 예시 사진입니다."
 imageCredit: "Kari Shea"
 imageCreditUrl: "https://unsplash.com/photos/1SAnrIxw5OY"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-galaxy-book5"
 keySpecs:
   - label: "갤럭시북4(15.6형) 무게"
     value: "1.55kg"

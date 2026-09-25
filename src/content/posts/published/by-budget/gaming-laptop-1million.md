@@ -12,7 +12,10 @@ imageAlt: "보라색 네온 조명이 켜진 게이밍 책상"
 imageCaption: "게이밍 데스크 예시 사진입니다."
 imageCredit: "Chuck Fortner"
 imageCreditUrl: "https://unsplash.com/photos/LFVBohYmtgc"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-asus-tuf-gaming"
+  - "notebook-hp-victus"
+  - "notebook-lenovo-loq"
 keySpecs:
   - label: "100만원 초반 그래픽"
     value: "RTX 4050 / RTX 5060 (ASUS TUF A15 109만원)"

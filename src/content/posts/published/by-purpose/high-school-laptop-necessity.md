@@ -12,7 +12,8 @@ imageAlt: "창가에 나란히 놓인 빈 교실의 책상과 의자들"
 imageCaption: "교실 예시 사진입니다."
 imageCredit: "Allen Y"
 imageCreditUrl: "https://unsplash.com/photos/rkH8YVmjQ4w"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-samsung-plus2"
 keySpecs:
   - label: "2026년 3월부터 수업 중 원칙"
     value: "스마트기기 사용 금지"

@@ -25,6 +25,9 @@ keySpecs:
     value: "8GB 고정"
   - label: "맥북 에어(M5)"
     value: "16GB부터 (24·32GB 선택)"
+affiliateLinks:
+  - "notebook-lg-gram"
+  - "notebook-galaxy-book6"
 tags: ["노트북 램", "메모리 용량", "Copilot+ PC"]
 ---
 

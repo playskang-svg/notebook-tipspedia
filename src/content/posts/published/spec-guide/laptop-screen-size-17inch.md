@@ -12,7 +12,9 @@ imageAlt: "홈오피스 책상에 놓인 큰 화면 모니터"
 imageCaption: "큰 화면 노트북 예시 사진입니다."
 imageCredit: "Caspar Camille Rubin"
 imageCreditUrl: "https://unsplash.com/photos/0qvBNep1Y04"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-asus-rog-strix"
+  - "notebook-bag-17inch"
 keySpecs:
   - label: "ROG Strix SCAR 17 무게"
     value: "3.00kg"

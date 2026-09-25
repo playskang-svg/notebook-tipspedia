@@ -12,7 +12,8 @@ imageAlt: "책상 위에 놓인 노트북 한 대, 군더더기 없는 구성"
 imageCaption: "노트북 예시 사진입니다."
 imageCredit: "Faraaz Zuberi"
 imageCreditUrl: "https://unsplash.com/photos/YoIq2GyYcAU"
-affiliateLinks: []
+affiliateLinks:
+  - "notebook-samsung-plus2"
 keySpecs:
   - label: "CPU 등급"
     value: "인텔 셀러론 N4020급 (저전력 4코어)"
