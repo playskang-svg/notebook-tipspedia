@@ -34,6 +34,16 @@ const rssHref = getAssetPath("rss.xml");
   class="overflow-y-scroll scroll-smooth"
 >
   <head>
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-8Q7T3DST3J"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-8Q7T3DST3J");
+    </script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href={getAssetPath("favicon.svg")} />
