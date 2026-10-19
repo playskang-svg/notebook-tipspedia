@@ -9,7 +9,7 @@ sourceCheckedAt: 2026-10-20
 models: ["Apple 맥북 에어 13 M5 (A3449)"]
 affiliateLinks:
   - "notebook-macbook-air-m5"
-ogImage: /images/m5/m5-thumb.webp
+ogImage: https://notebook.tipspedia.kr/images/m5/m5-thumb.webp
 keySpecs:
   - label: "칩"
     value: "M5 · 10코어 CPU (기본형 8코어 GPU)"
