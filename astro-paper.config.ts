@@ -12,6 +12,8 @@ export default defineAstroPaperConfig({
     lang: "ko",
     timezone: "Asia/Seoul",
     dir: "ltr",
+    // 네이버 서치어드바이저 소유확인 (2026-11-11)
+    naverVerification: "fafa8a2f680dc889470876de958532e36e59ba9e",
   },
   posts: {
     perPage: 10,
