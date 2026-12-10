@@ -1,4 +1,5 @@
 /sitemap.xml /sitemap-index.xml 301
+/rss /rss.xml 200
 
 /posts/college-online-lecture-laptop/ /posts/online-lecture-laptop-recommendation/ 301
 /posts/online-lecture-laptop-meaning/ /posts/online-lecture-laptop-recommendation/ 301
